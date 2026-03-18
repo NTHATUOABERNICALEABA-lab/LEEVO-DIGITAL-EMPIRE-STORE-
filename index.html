@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LEEVO DIGITAL EMPIRE</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<style>
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  text-align: center;
+  padding: 50px 20px 30px 20px;
+  color: white;
+  position: relative;
+}
+
+/* Animated Logo */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+.logo-container svg {
+  width: 60px;
+  height: 60px;
+  animation: spin 6s linear infinite;
+}
+@keyframes spin {
+  from { transform: rotate(0deg);}
+  to { transform: rotate(360deg);}
+}
+.logo-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #22c55e;
+  text-shadow: 1px 1px 3px black;
+}
+
+/* Container and Section */
+.container { padding: 20px; }
+h2 { border-bottom:2px solid #22c55e; padding-bottom:5px; margin-bottom:15px;}
+
+/* Products Grid */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background:#1e293b;
+  border-radius:15px;
+  padding:20px;
+  transition:0.3s;
+  position: relative;
+  overflow: hidden;
+}
+.card:hover { transform: scale(1.05); box-shadow: 0 5px 20px rgba(34,197,94,0.5); }
+.card h3 { margin-top:0; display:flex; align-items:center; gap:10px; }
+.card h3 i { color:#22c55e; font-size:22px; }
+.price { color:#22c55e; font-weight:bold; margin-top:10px; }
+button {
+  background:#22c55e;
+  color:white;
+  border:none;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+  margin-top:10px;
+  width:100%;
+}
+
+/* Cart */
+.cart {
+  background:#020617;
+  padding:20px;
+  margin-top:30px;
+  border-radius:12px;
+}
+.cart ul { list-style: none; padding-left:0;}
+.cart h3 { margin-top:10px;}
+
+/* Responsive */
+@media(max-width:600px){
+  .logo-text { font-size:22px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- Animated Logo -->
+  <div class="logo-container">
+    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="30" stroke="#22c55e" stroke-width="4"/>
+      <path d="M2 32H62M32 2V62M10 10L54 54M54 10L10 54" stroke="#22c55e" stroke-width="2"/>
+    </svg>
+    <div class="logo-text">LEEVO DIGITAL EMPIRE</div>
+  </div>
+  <p>All-in-One Digital Services & Freelance Agency 🚀</p>
+</header>
+
+<div class="container">
+
+<h2>📘 Digital & Writing Services</h2>
+<div class="products">
+<div class="card">
+<h3><i class="fa-solid fa-book"></i> Freelancing eBook</h3>
+<p class="price">M100</p>
+<button onclick="addToCart('Freelancing eBook',100)">Add to Cart</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-book-open"></i> Digital Hustle Guide</h3>
+<p class="price">M80</p>
+<button onclick="addToCart('Digital Hustle Guide',80)">Add to Cart</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-pen"></i> Student Notes</h3>
+<p class="price">M50</p>
+<button onclick="addToCart('Student Notes',50)">Add to Cart</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-file-lines"></i> Proofreading</h3>
+<p class="price">M40</p>
+<button onclick="addToCart('Proofreading',40)">Add to Cart</button>
+</div>
+</div>
+
+<h2>💼 Business & Admin Services</h2>
+<div class="products">
+<div class="card">
+<h3><i class="fa-solid fa-file-invoice"></i> Business Proposals</h3>
+<p class="price">M200</p>
+<button onclick="addToCart('Business Proposals',200)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-chart-line"></i> Data Analysis</h3>
+<p class="price">M150</p>
+<button onclick="addToCart('Data Analysis',150)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-briefcase"></i> Administration Work</h3>
+<p class="price">M100</p>
+<button onclick="addToCart('Administration Work',100)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-magnifying-glass"></i> Business Research</h3>
+<p class="price">M150</p>
+<button onclick="addToCart('Business Research',150)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-display"></i> Business Presentations</h3>
+<p class="price">M120</p>
+<button onclick="addToCart('Business Presentations',120)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-comments"></i> Consultations</h3>
+<p class="price">M250</p>
+<button onclick="addToCart('Consultations',250)">Order</button>
+</div>
+</div>
+
+<h2>💻 Tech & Marketing Services</h2>
+<div class="products">
+<div class="card">
+<h3><i class="fa-solid fa-code"></i> Software Development</h3>
+<p class="price">M500+</p>
+<button onclick="addToCart('Software Development',500)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-laptop-code"></i> Web Development</h3>
+<p class="price">M400+</p>
+<button onclick="addToCart('Web Development',400)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-bullhorn"></i> Marketing & Promotion</h3>
+<p class="price">M200</p>
+<button onclick="addToCart('Marketing & Promotion',200)">Order</button>
+</div>
+<div class="card">
+<h3><i class="fa-solid fa-id-card"></i> CV & Resume Services</h3>
+<p class="price">M80</p>
+<button onclick="addToCart('CV & Resume Services',80)">Order</button>
+</div>
+</div>
+
+<div class="cart">
+<h2>🛒 Cart</h2>
+<ul id="cartItems"></ul>
+<h3>Total: M<span id="total">0</span></h3>
+<button onclick="checkout()">Checkout via WhatsApp</button>
+</div>
+
+</div>
+
+<script>
+let cart = [];
+let total = 0;
+
+function addToCart(name, price){
+  cart.push(name+" - M"+price);
+  total += price;
+  let li = document.createElement("li");
+  li.innerText = name+" - M"+price;
+  document.getElementById("cartItems").appendChild(li);
+  document.getElementById("total").innerText = total;
+}
+
+function checkout(){
+  if(cart.length===0){ alert("Cart is empty!"); return;}
+  let message="Hello, I want to order:\n\n";
+  cart.forEach(item => { message+="- "+item+"\n";});
+  message+="\nTotal: M"+total;
+  let url="https://wa.me/26656637211?text="+encodeURIComponent(message);
+  window.open(url,"_blank");
+}
+</script>
+
+</body>
+</html>
